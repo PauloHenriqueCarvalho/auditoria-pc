@@ -1,0 +1,16 @@
+{
+  "MachineName": "SNLDNWSK03",
+  "Ram": [
+    {
+      "Slot": "",
+      "Capacity": 17179869184,
+      "Serial": "CE4C0000"
+    }
+  ],
+  "Disks": [
+    {
+      "Model": "NVMe BC711 NVMe SK hynix 512GB",
+      "Serial": "FNB7N79471030846X_00000001."
+    }
+  ]
+}
